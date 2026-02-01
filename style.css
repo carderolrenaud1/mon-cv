@@ -1,0 +1,11 @@
+.test{background-color: blue;}
+div{
+    display: inline;
+}
+header{display: flex;justify-content: space-evenly;}
+ul{
+  display: flex; justify-content: space-evenly; list-style-type: none;
+}
+li{
+    margin-left: 20px;
+}
